@@ -1,1 +1,0 @@
-# Structure of a selectorlib file.
